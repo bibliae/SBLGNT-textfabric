@@ -12,6 +12,26 @@ Text-Fabric has proven to be an excellent linguistic research tool as it can use
 1.	Linguistic Research into the Septuagint Greek and Koine Greek of the NT is made possible within the TF environment. Particularly valence analysis of Greek verbs will become possible. Also, valence comparison between Greek and Hebrew words can be carried out.
 2.	Since the BibleOL uses the SBLGNT version, we now offer with the TF SBLGNT app the possibility to create vocab lists and identify text material for BibleOL based exercises.
 
+
+# License
+This work is licensed under a
+[Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+That means:
+
+* You may download the data and use it: process, copy, modify;
+* You may use the data to create new software applications;
+* You may use the data for research and publish any amount of results;
+* When you publish this data or results you obtained from them, you have to comply with the following:
+  * give proper attribution to the data when you use it in new applications,
+    by citing this persistent identifier:
+    [10.5281/zenodo.5826258](https://doi.org/10.5281/zenodo.5826258).
+  * do not use the data for commercial applications without consent;
+    for any commercial use, please contact the
+    [Society of Biblical Literature](https://www.sbl-site.org/) and [Logos Bible Software](https://www.logos.com/).
+
+
+
+
 # How to get started?
 Run in a jupyter notebook the following command:
 ```phython
